@@ -92,10 +92,8 @@ stargazer(dt[, .(BEGIN_YEARMONTH, BEGIN_DAY, BEGIN_TIME, END_YEARMONTH,
           title = "dt Part 1")
 ```
 
-```
-## 
-## % Error: Argument 'summary' must be NULL, or of type 'logical' (TRUE/FALSE)
-```
+
+% Error: Argument 'summary' must be NULL, or of type 'logical' (TRUE/FALSE) 
 
 ```r
 kable(dt[, .(YEAR, MONTH_NAME, BEGIN_DATE_TIME, CZ_TIMEZONE, 
