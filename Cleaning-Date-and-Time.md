@@ -88,25 +88,17 @@ dt <- fread(file, nrows = 10,
                        "CZ_TIMEZONE"))
 
 stargazer(dt[, .(BEGIN_YEARMONTH, BEGIN_DAY, BEGIN_TIME, END_YEARMONTH, 
-             END_DAY, END_TIME, YEAR)], type = "html", 
+             END_DAY, END_TIME, YEAR)], summary = "FALSE", type = "html", 
           title = "dt Part 1")
 ```
 
 
-<table style="text-align:center"><caption><strong>dt Part 1</strong></caption>
-<tr><td colspan="6" style="border-bottom: 1px solid black"></td></tr><tr><td style="text-align:left">Statistic</td><td>N</td><td>Mean</td><td>St. Dev.</td><td>Min</td><td>Max</td></tr>
-<tr><td colspan="6" style="border-bottom: 1px solid black"></td></tr><tr><td style="text-align:left">BEGIN_YEARMONTH</td><td>10</td><td>195,007.100</td><td>2.025</td><td>195,004</td><td>195,010</td></tr>
-<tr><td style="text-align:left">BEGIN_DAY</td><td>10</td><td>17.400</td><td>10.700</td><td>1</td><td>29</td></tr>
-<tr><td style="text-align:left">BEGIN_TIME</td><td>10</td><td>1,572.000</td><td>559.912</td><td>130</td><td>2,100</td></tr>
-<tr><td style="text-align:left">END_YEARMONTH</td><td>10</td><td>195,007.100</td><td>2.025</td><td>195,004</td><td>195,010</td></tr>
-<tr><td style="text-align:left">END_DAY</td><td>10</td><td>17.400</td><td>10.700</td><td>1</td><td>29</td></tr>
-<tr><td style="text-align:left">END_TIME</td><td>10</td><td>1,572.000</td><td>559.912</td><td>130</td><td>2,100</td></tr>
-<tr><td style="text-align:left">YEAR</td><td>10</td><td>1,950.000</td><td>0.000</td><td>1,950</td><td>1,950</td></tr>
-<tr><td colspan="6" style="border-bottom: 1px solid black"></td></tr></table>
+% Error: Argument 'summary' must be NULL, or of type 'logical' (TRUE/FALSE) 
 
 ```r
 kable(dt[, .(YEAR, MONTH_NAME, BEGIN_DATE_TIME, CZ_TIMEZONE, 
-             END_DATE_TIME)])
+             END_DATE_TIME)], summary = "FALSE", type = "html", 
+          title = "dt Part 2")
 ```
 
 
